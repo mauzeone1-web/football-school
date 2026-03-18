@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Академия Футбола | Школа Твоих Побед</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Outfit:wght@300;600;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loader" class="loader">
+        <video id="loader-video" autoplay muted playsinline class="loader-video">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-soccer-player-kicking-a-ball-in-the-field-at-night-42710-large.mp4" type="video/mp4">
+        </video>
+        <div class="loader-overlay">
+            <div class="loader-school-name">Академия Футбола <br><span>GOAL ACADEMY</span></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">GOAL<span>ACADEMY</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#programs">Программы</a></li>
+                <li><a href="#coaches">Тренеры</a></li>
+                <li><a href="#contact">Записаться</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Пробная тренировка</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content container">
+            <h1 class="hero-title">Стань легендой <br><span>футбола</span></h1>
+            <p class="hero-subtitle">Профессиональное обучение для детей и подростков под руководством мастеров спорта. Твой путь к вершине начинается здесь.</p>
+            <div class="hero-btns">
+                <a href="#programs" class="btn btn-primary">Выбрать программу</a>
+                <a href="#about" class="btn btn-secondary">Узнать больше</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <section id="programs" class="programs container">
+        <h2 class="section-title">Наши <span>программы</span></h2>
+        <div class="program-grid">
+            <div class="program-card">
+                <div class="card-icon">⚽</div>
+                <h3>Junior (6-10 лет)</h3>
+                <p>Основы техники, координация и радость от игры. Первые шаги в большом спорте.</p>
+                <ul class="card-features">
+                    <li>Развитие моторики</li>
+                    <li>Игровая форма</li>
+                    <li>Командный дух</li>
+                </ul>
+            </div>
+            <div class="program-card featured">
+                <div class="card-icon">🔥</div>
+                <h3>Pro (11-15 лет)</h3>
+                <p>Интенсивные тренировки, тактика и физическая подготовка. Подготовка к клубам.</p>
+                <ul class="card-features">
+                    <li>Тактическая грамотность</li>
+                    <li>Силовые показатели</li>
+                    <li>Участие в турнирах</li>
+                </ul>
+            </div>
+            <div class="program-card">
+                <div class="card-icon">⚡</div>
+                <h3>Elite (Индивидуально)</h3>
+                <p>Персональный план развития, работа над слабыми зонами и психология победителя.</p>
+                <ul class="card-features">
+                    <li>1-на-1 с тренером</li>
+                    <li>Видеоанализ</li>
+                    <li>Режим профи</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact container">
+        <div class="contact-box">
+            <div class="contact-info">
+                <h2>Готовы начать?</h2>
+                <p>Оставьте заявку на бесплатную пробную тренировку. Мы перезвоним вам в течение 15 минут.</p>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Номер телефона" required>
+                <select>
+                    <option value="" disabled selected>Выберите возраст</option>
+                    <option value="6-10">6-10 лет</option>
+                    <option value="11-15">11-15 лет</option>
+                    <option value="other">Другое</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">GOAL<span>ACADEMY</span></div>
+            <p>&copy; 2026 Академия Футбола. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
